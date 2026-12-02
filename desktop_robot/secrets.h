@@ -1,8 +1,13 @@
-#ifndef SECRETS_H
-#define SECRETS_H
+// WiFi Credentials
+#define WIFI_SSID "Your_SSID"
+#define WIFI_PASS "Your_Password"
 
-#define SECRET_WIFI_SSID     ""
-#define SECRET_WIFI_PASSWORD ""
-#define SECRET_OWM_API_KEY   ""
+// API Keys
+#define OPENWEATHERMAP_KEY "Your_OpenWeatherMap_Key"
+#define MSFT_STOCK_API_KEY "Your_Stock_API_Key" // If using a specific provider
 
-#endif
+// GitHub Stats
+#define GITHUB_USERNAME "myklobe"
+
+// Local Secrets (Add anything else here)
+#define DEVICE_NAME "DeskBuddy"
