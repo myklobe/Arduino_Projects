@@ -1,0 +1,8 @@
+#ifndef SECRETS_H
+#define SECRETS_H
+
+#define SECRET_WIFI_SSID     "SV_IoT"
+#define SECRET_WIFI_PASSWORD "8017875739"
+#define SECRET_OWM_API_KEY   "8c718be35f8f2e3f966811f31ca1b571"
+
+#endif
